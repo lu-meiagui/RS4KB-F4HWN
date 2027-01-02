@@ -1,11 +1,11 @@
 # UV-Fabric
 
-A portable app for Linux and Windows made in GTK3 (C code) to create, simulate, and package overlay apps for the F4HWN firmware on Quansheng UV-K5 / UV-K1 radios.
+A portable app for Linux and Windows built with GTK3 in C to create, simulate, and package overlay apps for the F4HWN firmware on Quansheng UV-K5 (8) v3 and UV-K1 radios.
+
+This app is heavily inspired by: Scratch, Android Studio, GameMaker Studio 8.0, and MIT App Inventor.
 
 ## > **Status:** 
 (02/01/2027) Alfa 1.0 Linux
-
----
 
 ## Quick Install (Linux)
 
