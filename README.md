@@ -2,7 +2,7 @@
 
 A portable app for Linux and Windows built with GTK3 in C to create, simulate, and package overlay apps for the F4HWN firmware on Quansheng UV-K5 (8) v3 and UV-K1 radios.
 
-This app is heavily inspired by: Scratch, Android Studio, GameMaker Studio 8.0, and MIT App Inventor.
+This app is heavily inspired by: Scratch, Android Studio, GameMaker Studio 8.0, and MIT AI2 Companion.
 
 ## > **Status:** 
 (02/01/2027) Alfa 1.0 Linux
