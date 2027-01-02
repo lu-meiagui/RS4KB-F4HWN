@@ -1,0 +1,23 @@
+# UV-Fabric
+
+> Entorno de desarrollo visual y en C para crear aplicaciones overlay (.app) para radios Quansheng UV-K5 y UV-K1 con firmware F4HWN.
+
+UV-Fabric es un programa de escritorio para Linux (C con GTK3) que funciona como un "Android Studio ligero" para radios Quansheng modificadas con F4HWN. Permite programar arrastrando bloques visuales (estilo Scratch) o escribiendo C para ARM (arm-none-eabi-gcc).
+
+## Características principales
+
+- Editor dual: bloques que generan `app.c`, o código C con piezas reutilizables (`piezas/`).
+- Diseñador visual de la pantalla de 128 x 64.
+- Niveles de API 1 a 5, con SDK descargable. Genera `NOMBRE.app` para firmware 6.0.0 a 7.0.0 y `NOMBRE_8.app` para 8.0.0.
+- Simulador en una pestaña, con el módulo externo uvk1-app-bench (se descarga aparte).
+- Envío directo a la radio por USB serie (`/dev/ttyUSB0` o `/dev/ttyACM0`), sin herramientas externas.
+- Compartir apps por texto (`UVF1:...`) o por código QR de nivel M.
+
+## Para IA
+
+- Guía de desarrollo: AGENTS.md (también GEMINI.md).
+
+## Enlaces
+
+- Repositorio oficial: https://github.com/lu-meiagui/UV-Fabric
+- Licencia: Apache-2.0

@@ -1,0 +1,16 @@
+UV-Fabric
+Copyright 2026 lu meiagui (https://github.com/lu-meiagui). Licencia: Apache License 2.0 (ver LICENSE).
+
+Este proyecto incluye codigo derivado de:
+
+  uvk1-app-bench (https://github.com/dobrishinov/uvk1-app-bench)
+  Autor: Georgi Dobrishinov
+  Licencia: Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+
+Archivo afectado: thumb.c (port a C de cpu.js, el interprete Cortex-M0+).
+
+Este archivo NOTICE conserva el aviso de origen que exige la seccion 4 de
+Apache-2.0. El texto completo de esa licencia esta en la URL de arriba.
+
+Tambien se usa Unicorn (GPLv2 y licencia comercial, https://www.unicorn-engine.org)
+solo en test_thumb.py, como referencia de prueba. No se distribuye con el programa.
