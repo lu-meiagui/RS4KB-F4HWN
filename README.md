@@ -5,7 +5,7 @@ A portable app for Linux and Windows built with GTK3 in C to create, simulate, a
 This app is heavily inspired by: Scratch, Android Studio, GameMaker Studio 8.0, and MIT AI2 Companion.
 
 ## > **Status:** 
-(02/01/2027) Alfa 1.0 Linux
+(02/01/2027) Alfa 1.0 Linux (not relased)
 
 ## Quick Install (Linux)
 
